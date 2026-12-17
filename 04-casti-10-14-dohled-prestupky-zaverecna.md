@@ -2702,10 +2702,6 @@ Termín 3 měsíce je společný pro všechny tři varianty. **Marným uplynutí
 
 Pro tato přechodná řízení se **nepoužijí části druhá a třetí správního řádu** (z. č. 500/2004 Sb., obecná ustanovení o správním řízení a o správním řízení v užším smyslu). Důvod: zjednodušení a urychlení masového procesu (tisíce žádostí). ČNB rozhodne **zjednodušeným postupem** — bez ústního jednání, bez plného dokazování, ve lhůtě 15 měsíců.
 
-#### Vztah k SDEU — judikatura k MCD
-
-K této problematice se SDEU vyjadřoval (např. ve věcech Lexitor C-383/18, Bondora C-453/10, OPR-Finance C-679/18) — princip „**proporcionálního výkladu**" přechodných ustanovení a respektování legitimního očekávání spotřebitelů. Konkrétní spisové značky nejsou v tomto komentáři ověřovány z lokálních zdrojů.
-
 #### F. Kazuistika
 
 **1. Modelová situace.** Zprostředkovatel Z (FO podnikatel) zprostředkovával před účinností SÚ spotřebitelské úvěry jiné než na bydlení. Po účinnosti se rozhodl pokračovat jako vázaný zástupce poskytovatele P. P jej však do registru ČNB oznámil až po lhůtě (až v dubnu 2017). Z mezitím dál zprostředkovával úvěry. Spotřebitel namítá neoprávněné zprostředkování. Důkazy: dosavadní oprávnění Z, oznámení P do registru s datem, smlouvy o zprostředkování z přechodného období, registr ČNB.
